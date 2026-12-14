@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/model-engine/assets/hero.svg" alt="Model Engine — The local and self-hosted model lifecycle." width="100%" />
+<img src="assets/hero.svg" alt="Model Engine — The local and self-hosted model lifecycle." width="100%" />
 
 [EA Agentic Platform](https://github.com/EA-Agentic/platform) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing-and-collaboration)
 
@@ -24,7 +24,7 @@ Fragmented systems can obscure ownership, provenance, lifecycle and authority. N
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/model-engine/assets/architecture.svg" alt="Model Engine conceptual architecture" width="100%" />
+<img src="assets/architecture.svg" alt="Model Engine conceptual architecture" width="100%" />
 
 Not a new training/inference engine, Kubernetes replacement or Agent runtime. Company may request scoped jobs; Gateway owns inference traffic routing. Validate dataset/weight rights, untrusted model artifacts and deserialization; isolate workloads, secrets and GPU quotas; review promotion and serving access.
 
