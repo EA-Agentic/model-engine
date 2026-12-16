@@ -16,7 +16,7 @@ Restoring the previous serving revision should preserve the newer experiment, it
 
 ## Architecture
 
-<img src="assets/map.svg" alt="Model artifact · Version + digest · Dataset · Pinned snapshot · Training run · Job + checkpoint · Evaluation · Recorded metrics · Serving · Active revision" width="100%" />
+<img src="assets/map.svg" alt="The proposed model workflow connects data snapshots, training checkpoints, evaluation and approved deployments. Operators can restore the previous version." width="100%" />
 
 ### How can a release be traced?
 
@@ -59,4 +59,4 @@ Describe a small reproducibility test using data you have permission to share.
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/model-engine/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/model-engine).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/model-engine).
