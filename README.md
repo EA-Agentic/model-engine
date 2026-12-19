@@ -34,7 +34,7 @@ Use a small synthetic dataset with recorded rights and checksums. Reproduce the 
 
 ## Roadmap
 
-<img src="assets/plan.svg" alt="01 — Run a synthetic dataset, 02 — Trace training and evaluation, 03 — Test serving and rollback" width="100%" />
+<img src="assets/plan.svg" alt="01 — Prepare synthetic data — Record its version and origin. 02 — Train and evaluate — Link scores to a specific build. 03 — Rehearse rollback — Restore the prior serving version." width="100%" />
 
 [Full plan and acceptance criteria](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/SEPARATION_ROADMAP.md) · Stages depend on verification. Release dates are open.
 
@@ -59,4 +59,4 @@ Describe a small reproducibility test using data you have permission to share.
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/model-engine/README.md)
 
-Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/model-engine).
+Canonical documentation source: [45978ce95293](https://github.com/EA-Agentic/company/tree/45978ce952933130f5965ee01f01c8b5adddf3ba/docs/plan/ecosystem/readmes/model-engine).
